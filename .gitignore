@@ -1,0 +1,11 @@
+# Nunca al repositorio: claves, datos locales, compilaciones y dependencias.
+.env*
+!.env.example
+.data/
+.data-test/
+node_modules/
+.next*/
+.netlify/
+test-results/
+playwright-report/
+*.tsbuildinfo

@@ -1,0 +1,21 @@
+{
+  "_about": "Lo que nunca debe aparecer en el producto (lo usan sweep.py, listing.py y las pruebas). Los colores son aproximaciones de la marca del original (no verificados contra su guía de marca): sirven como red de seguridad, no como referencia exacta. «Bigin» y «Zia» (submarcas) se quitaron de avoid: el barrido las confunde con «bigint» y con texto minificado; nada del producto las usa.",
+  "name": "Rumbo",
+  "name_is_provisional": true,
+  "avoid": [
+    "Zoho",
+    "Zoho Corporation",
+    "Zoho CRM"
+  ],
+  "domains": [
+    "zoho.com",
+    "zoho.eu",
+    "zohowebstatic.com"
+  ],
+  "colors": [
+    "#e42527",
+    "#089949",
+    "#226db4",
+    "#f9b21d"
+  ]
+}

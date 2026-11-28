@@ -1,0 +1,30 @@
+  AAA   16.53:1  text                     on bg                   
+  AAA   15.10:1  text                     on canvas               
+  AAA   14.22:1  text                     on surface-2            
+  AA     6.45:1  text-muted               on bg                   
+  AA     5.89:1  text-muted               on canvas               
+  AA     5.55:1  text-muted               on surface-2            
+  AA     6.41:1  on-accent                on accent               
+  AAA    8.60:1  on-accent                on accent-hover         
+  AA     6.41:1  accent                   on bg                   
+  AA     5.85:1  accent                   on canvas               
+  AAA    7.39:1  accent-strong            on accent-soft          
+  AAA   10.33:1  nav-text                 on nav-bg               
+  AAA    9.09:1  nav-text-active          on nav-active-bg        
+  AA     6.63:1  nav-text                 on nav-active-bg        
+  AA     6.57:1  danger                   on bg                   
+  AA     5.75:1  danger                   on danger-soft          
+  AA     6.57:1  on-accent                on danger               
+  AA     5.84:1  success                  on bg                   
+  AA     5.14:1  success                  on success-soft         
+  AA     6.33:1  warning                  on bg                   
+  AA     5.69:1  warning                  on warning-soft         
+  AA     6.35:1  info                     on bg                   
+  AA     5.48:1  info                     on info-soft            
+  PASS   3.67:1  border-input             on bg                   ui
+  PASS   3.35:1  border-input             on canvas               ui
+  PASS   6.41:1  focus                    on bg                   ui
+  PASS   5.85:1  focus                    on canvas               ui
+  PASS  14.16:1  nav-text-active          on nav-bg               ui
+
+  28 pairs, 0 failing AA

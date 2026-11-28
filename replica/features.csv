@@ -1,0 +1,61 @@
+feature,area,priority,original,clone,notes
+Barra de navegación con módulos (Inicio Leads Contactos Cuentas Oportunidades Actividades),shell,must,yes,yes,
+Crear lead con validación (apellido y empresa obligatorios),leads,must,yes,yes,S03 F01; probado en navegador
+Lista de leads con columnas clave,leads,must,yes,yes,S02; los convertidos salen de la lista salvo filtro Estado=Convertido
+Ficha de lead con detalles,leads,must,yes,yes,S04
+Editar lead,leads,must,yes,yes,S03; probado en navegador
+Convertir lead en contacto + cuenta,leads,must,yes,yes,S05 F02; probado en navegador
+Crear oportunidad opcional al convertir,leads,must,yes,yes,S05 F02; probado con y sin oportunidad
+Asociar a cuenta existente si la empresa ya existe al convertir,leads,must,yes,yes,evita duplicados; probado con Talleres Arrieta: no se duplica
+Impedir convertir un lead dos veces,leads,must,yes,yes,ID_ALREADY_CONVERTED en la API; la página de conversión redirige; la acción devuelve error
+Lista de contactos,contacts,must,yes,yes,S06
+Ficha de contacto con cuenta y oportunidades relacionadas,contacts,must,yes,yes,S07
+Lista de cuentas,accounts,must,yes,yes,S08
+Ficha de cuenta con contactos y oportunidades,accounts,must,yes,yes,S09; incluye actividades de sus contactos y oportunidades
+Vista kanban del embudo por etapa,deals,must,yes,yes,S10
+Total de importe por columna del kanban,deals,must,yes,yes,Aggregate By; importe y ponderado por probabilidad
+Mover oportunidad de etapa arrastrando,deals,must,yes,yes,F03; verificado con eventos de arrastre sintéticos; el arrastre real con ratón no se pudo automatizar
+Mover oportunidad de etapa sin ratón (teclado o menú),deals,must,no,yes,accesibilidad; mejora sobre el original; selector Mover en cada tarjeta y barra de etapas en la ficha
+Vista lista de oportunidades,deals,must,yes,yes,S11
+Ficha de oportunidad con barra de etapas,deals,must,yes,yes,S12; con historial de etapas
+Crear oportunidad manualmente,deals,must,yes,yes,"S13; probado en navegador (importe con formato 12.500,50)"
+Registrar tarea / llamada / reunión ligada a un registro,activities,must,yes,yes,S15 F04; llamada en lead y tarea en oportunidad probadas; reunión no probada
+Actividades abiertas y cerradas en cada ficha,activities,must,yes,yes,
+Completar una tarea,activities,must,yes,yes,y reabrirla
+Notas en cada ficha,notes,must,yes,yes,F05
+Búsqueda global por nombre empresa email,search,must,yes,yes,S16 F06; sin distinguir acentos
+Línea de tiempo del registro (creado convertido cambios de etapa actividades),records,should,yes,partial,solo historial de etapas en oportunidades
+Historial de cambios de etapa,deals,should,yes,yes,Stage History
+Motivo de pérdida al mover a Perdida,deals,should,yes,yes,kanban y ficha; probado por e2e F03-E2 y F03-E4
+Vistas guardadas por lista (Mis leads / Todos / Recientes),views,should,yes,partial,F07; vistas fijas Todos / Míos / Creados esta semana; no se pueden guardar vistas propias
+Filtros por campo en las listas,views,should,yes,partial,"F07; estado y origen en leads, etapa en oportunidades"
+Página de Inicio con mis tareas y cierres próximos,home,should,yes,yes,S01
+Lista de actividades con pestañas por tipo,activities,should,yes,yes,S14
+Tareas vencidas resaltadas,activities,should,yes,yes,
+Editar y borrar contactos cuentas y oportunidades,records,should,yes,yes,"editar los 4 tipos; borrar con confirmación (solo quien lo tiene asignado o un admin, lo impone la base de datos); probado en el proyecto real"
+Propietario de cada registro y filtro por propietario,team,should,yes,yes,se reasigna desde cada formulario de edición; solo a personas de la misma empresa (trigger); vista Míos
+Inicio de sesión y equipo con varios usuarios,auth,should,yes,yes,"Supabase Auth + empresas e invitaciones; probado contra el proyecto real (registro, confirmación de correo, empresa); invitar a una segunda persona real no probado"
+Probabilidad e importe ponderado por etapa,deals,should,yes,yes,
+Diseño adaptable a móvil,shell,should,yes,yes,comprobado a 375 px en leads y oportunidades
+Configurar etapas del embudo,settings,could,yes,no,S17
+Importar y exportar CSV,data,could,yes,no,
+Etiquetas en registros,records,could,yes,no,
+Recordatorios de actividades,activities,could,yes,no,
+Acciones masivas en listas,views,could,yes,no,
+Varios embudos,deals,could,yes,no,edición Standard del original
+Detección de duplicados al crear,leads,could,yes,no,
+Marketplace de extensiones,integrations,skip,yes,skip,su red de partners no es parte del producto
+Automatizaciones y blueprints,automation,skip,yes,skip,fuera de alcance por decisión
+IA y predicciones,ai,skip,yes,skip,fuera de alcance por decisión
+Telefonía integrada,telephony,skip,yes,skip,fuera de alcance por decisión
+Integraciones de correo y calendario,integrations,skip,yes,skip,fuera de alcance por decisión
+Analítica avanzada y previsiones,analytics,skip,yes,skip,fuera de alcance por decisión
+Inventario presupuestos y CPQ,inventory,skip,yes,skip,fuera del núcleo de ventas
+Campos módulos y diseños personalizables,customization,skip,yes,skip,campos fijos en Rumbo
+Portales de clientes,portals,skip,yes,skip,fuera del núcleo de ventas
+Buscar leads y contactos por número de teléfono,search,should,no,yes,"M1 fixes.md: 9 reseñas/2 fuentes + búsqueda 39/6; hecho: búsqueda global y listas, ignora espacios, guiones y prefijo (+34/0034); e2e M1 y probado en Supabase real"
+"Acciones rápidas en la ficha (llamar, registrar llamada, tarea, nota a un toque)",activities,should,no,yes,"M2 fixes.md: actividades 93/8; hecho: barra en las 4 fichas (Llamar tel:, Registrar llamada, + Tarea, + Reunión, + Nota); e2e M2 y probado en Supabase real"
+Todo igual en móvil que en ordenador; instalable como app,shell,should,no,partial,M3 fixes.md: web adaptable ya; falta instalable y revisar cada pantalla en móvil
+Papelera: recuperar lo borrado durante 30 días,records,should,no,no,M4 fixes.md: 4/3 fino + datos 53/7
+Entrar con enlace mágico por correo,auth,could,no,no,M5 fixes.md: acceso 30/7
+Registro de cambios público y monitor de errores,shell,could,no,partial,M6 fixes.md: pruebas automáticas hechas; falta changelog y monitor al publicar
