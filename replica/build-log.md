@@ -198,3 +198,10 @@ Detalle completo en `backend.md`.
   nombre del original). `launch/launch-plan.md`. Sin ficha de tiendas: Rumbo es web.
 - `npm run test:e2e`: 59/59 (3 pruebas nuevas de la página: accesibilidad, móvil, sin «proof» falso).
 - Pendiente: nombre definitivo, dominio, publicación (`/replica-deploy`), legal, cobros y exportar CSV.
+
+## 10. Publicación en Netlify (2026-11-28)
+
+- En línea en https://rumbo-crm-xa547.netlify.app, compilado por Netlify desde GitHub.
+- 404 en todas las páginas: Netlify no leía `netlify.toml` de la raíz con base `web` → movido a `web/netlify.toml` con `@netlify/plugin-nextjs`.
+- «Unrecognized Git contributor» (plan gratis + repositorio privado): GitHub conectado en el perfil y en Git Contributors del equipo; los commits ya no llevan coautor «Claude».
+- Pendiente: que el usuario entre con su cuenta y pruebe el flujo principal en el móvil.

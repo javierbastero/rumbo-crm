@@ -1,6 +1,8 @@
 # Publicación de Rumbo
 
-Fase: **gratis y solo para el equipo del usuario**, sin dominio propio (dirección `*.netlify.app`).
+Fase: **gratis y solo para el equipo del usuario**, sin dominio propio.
+
+**En línea:** https://rumbo-crm-xa547.netlify.app (desde 2026-11-28; `/presentacion`, `/acceso`, `/registro`, `/privacidad` responden 200; `/` y las páginas del CRM llevan a `/acceso` si no hay sesión).
 
 ## Control previo (2026-11-28)
 
@@ -14,7 +16,7 @@ Fase: **gratis y solo para el equipo del usuario**, sin dominio propio (direcci�
 | `next build` | ✅ |
 | `npm audit --omit=dev` | ✅ 0 vulnerabilidades |
 | bugs S1/S2 abiertos | ✅ ninguno (`bugs.md`: 3 S3, corregidos) |
-| privacidad | ⚠️ `/privacidad` publicada como **borrador** con huecos [ ] (responsable, contacto, plazos, región). Vale para uso interno; completar y revisar antes de abrir al público |
+| privacidad | ⚠️ `/privacidad` publicada como **borrador** con huecos [ ] (responsable, contacto, plazos; región ya completada: UE, Irlanda). Vale para uso interno; completar y revisar antes de abrir al público |
 | aviso legal / condiciones | ⚠️ pendiente (necesario antes de abrir al público o vender) |
 | banner de cookies | ✅ no hace falta: solo cookies de sesión, sin analítica ni publicidad |
 | borrar cuenta de usuario | ⚠️ **no construido**. Hoy: un admin quita a la persona del equipo y la cuenta se borra a mano en Supabase > Authentication > Users. Aceptable para uso interno; construir antes de abrir al público |
@@ -39,7 +41,8 @@ Fase: **gratis y solo para el equipo del usuario**, sin dominio propio (direcci�
 - **Autoría de los cambios:** el plan gratuito con repositorio privado solo publica cambios cuyos
   autores sean miembros de la cuenta de Netlify. Por eso los cambios de este proyecto **no llevan**
   la línea de coautor «Claude» (decisión del usuario, 2026-11-28). La cuenta de Netlify debe tener
-  GitHub conectado.
+  GitHub conectado en el perfil **y** en Equipo > Git Contributors (si no, «Unrecognized Git
+  contributor»).
 - **Correo:** Resend con la dirección de pruebas: solo entrega al dueño de la cuenta hasta
   conectar un dominio. Mientras tanto, las invitaciones se envían a mano (Rumbo lo avisa).
 
