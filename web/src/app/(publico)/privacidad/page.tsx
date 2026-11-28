@@ -7,7 +7,7 @@ export const metadata: Metadata = { title: "Privacidad" };
 // completar los datos marcados [ ] y que lo revise un profesional (RGPD/LOPDGDD).
 
 const PROCESSORS: [string, string, string][] = [
-  ["Supabase", "Base de datos e inicio de sesión: guarda las cuentas y todos los datos del CRM.", "Región elegida al crear el proyecto [completar]"],
+  ["Supabase", "Base de datos e inicio de sesión: guarda las cuentas y todos los datos del CRM.", "Unión Europea (Irlanda)"],
   ["Resend", "Envío de correos (invitaciones al equipo y avisos).", "Estados Unidos [comprobar garantías de transferencia]"],
   ["Netlify", "Alojamiento de la web: sirve las páginas y procesa las peticiones.", "Estados Unidos y red global [comprobar garantías de transferencia]"],
 ];
