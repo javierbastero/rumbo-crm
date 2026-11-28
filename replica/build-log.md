@@ -204,4 +204,4 @@ Detalle completo en `backend.md`.
 - En línea en https://rumbo-crm-xa547.netlify.app, compilado por Netlify desde GitHub.
 - 404 en todas las páginas: Netlify no leía `netlify.toml` de la raíz con base `web` → movido a `web/netlify.toml` con `@netlify/plugin-nextjs`.
 - «Unrecognized Git contributor» (plan gratis + repositorio privado): GitHub conectado en el perfil y en Git Contributors del equipo; los commits ya no llevan coautor «Claude».
-- Pendiente: que el usuario entre con su cuenta y pruebe el flujo principal en el móvil.
+- El usuario entró y probó el flujo principal en su móvil: funciona (2026-11-28).

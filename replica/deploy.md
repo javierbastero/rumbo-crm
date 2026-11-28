@@ -55,7 +55,7 @@ Fase: **gratis y solo para el equipo del usuario**, sin dominio propio.
    mostrarlas (`netlify env:import`), fijar `NEXT_PUBLIC_SITE_URL` y publicar.
 4. (Claude, con la sesión de Chrome del usuario) En Supabase > Authentication > URL Configuration:
    cambiar Site URL a la dirección de Netlify y añadir `https://…netlify.app/auth/confirm`.
-5. Probar en la web publicada: entrar, crear un lead, convertirlo, moverlo. El usuario lo prueba en su móvil.
+5. ✅ Probado en la web publicada desde el móvil del usuario (2026-11-28).
 
 ## Primera semana
 
