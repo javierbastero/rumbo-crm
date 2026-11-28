@@ -30,6 +30,16 @@ Fase: **gratis y solo para el equipo del usuario**, sin dominio propio (direcci�
   ser el de producción. Contiene los datos de ejemplo y el lead de prueba de la verificación:
   borrarlos cuando se empiece a usar de verdad. El desarrollo local y las pruebas usan la capa
   local o el modo de pruebas, nunca esta base.
+- **Publicación desde GitHub** (repositorio privado `javierbastero/rumbo-crm`, rama `main`):
+  Netlify compila en sus servidores. La publicación local con la herramienta de Netlify falla en
+  Windows al empaquetar el proxy de Next. La configuración está en `web/netlify.toml` (Netlify la
+  lee de la carpeta base `web`) con el adaptador `@netlify/plugin-nextjs`.
+- **Protección de Netlify** (pedir inicio de sesión de Netlify para ver la web): quitada en
+  producción, se mantiene en las versiones de prueba.
+- **Autoría de los cambios:** el plan gratuito con repositorio privado solo publica cambios cuyos
+  autores sean miembros de la cuenta de Netlify. Por eso los cambios de este proyecto **no llevan**
+  la línea de coautor «Claude» (decisión del usuario, 2026-11-28). La cuenta de Netlify debe tener
+  GitHub conectado.
 - **Correo:** Resend con la dirección de pruebas: solo entrega al dueño de la cuenta hasta
   conectar un dominio. Mientras tanto, las invitaciones se envían a mano (Rumbo lo avisa).
 
