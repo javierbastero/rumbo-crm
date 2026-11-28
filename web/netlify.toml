@@ -1,0 +1,14 @@
+# Publicación en Netlify (plan gratuito). La carpeta base del sitio es "web" (configurada en
+# Netlify), así que Netlify lee ESTE archivo, no uno en la raíz del repositorio.
+[build]
+  command = "npm run build"
+  publish = ".next"
+
+[build.environment]
+  # Next 16 necesita Node 20.9 o superior.
+  NODE_VERSION = "22"
+  NEXT_TELEMETRY_DISABLED = "1"
+
+# Adaptador oficial de Next.js para Netlify: crea las funciones de servidor y el proxy.
+[[plugins]]
+  package = "@netlify/plugin-nextjs"
